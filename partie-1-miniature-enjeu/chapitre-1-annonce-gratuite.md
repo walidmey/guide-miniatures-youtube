@@ -1,10 +1,18 @@
 # La miniature est votre annonce publicitaire gratuite
 
+{% hint style="info" %}
+Chaque affichage de votre vidéo est une opportunité gratuite de capter l'attention. La miniature agit comme une annonce, car elle doit convaincre quelqu'un de cliquer avant même qu'il découvre votre contenu.
+{% endhint %}
+
 Chaque fois que YouTube affiche votre vidéo dans un fil de recommandations, vous avez une impression gratuite. Une impression que vous n'avez pas payée, que vous n'avez pas attendue — YouTube la distribue parce que son algorithme pense que votre contenu peut plaire à cet utilisateur.
 
 Ce que vous faites de cette impression, c'est votre affaire.
 
----
+{% hint style="success" %}
+En optimisant votre miniature, vous pouvez gagner plus de clics, plus de vues, et plus de portée sans publier davantage. C'est l'un des leviers les plus rapides pour améliorer la performance d'une vidéo.
+{% endhint %}
+
+***
 
 ## Ce que mesure YouTube
 
@@ -18,15 +26,15 @@ Ces deux métriques sont interdépendantes : YouTube distribue d'abord à un pet
 
 Mais sans CTR suffisant, la vidéo ne passe jamais ce premier test.
 
----
+***
 
 ## Les chiffres réels du CTR en 2026
 
-| Situation | CTR moyen |
-|-----------|-----------|
-| CTR global moyen YouTube | 2 – 4 % |
-| Créateurs qui optimisent leurs miniatures | 6 – 10 % |
-| Chaînes avec système d'A/B testing miniatures | 8 – 15 % |
+| Situation                                                       | CTR moyen |
+| --------------------------------------------------------------- | --------- |
+| CTR global moyen YouTube                                        | 2 – 4 %   |
+| Créateurs qui optimisent leurs miniatures                       | 6 – 10 %  |
+| Chaînes avec système d'A/B testing miniatures                   | 8 – 15 %  |
 | Record documenté sur certaines niches (finance, IA, croissance) | 15 – 25 % |
 
 La différence entre 3 % et 9 % de CTR sur la même quantité d'impressions : 3 fois plus de vues. Sans publier une seule vidéo supplémentaire.
@@ -35,15 +43,15 @@ La différence entre 3 % et 9 % de CTR sur la même quantité d'impressions : 3 
 **Ce que ça change concrètement :** Une chaîne qui reçoit 10 000 impressions par vidéo et a un CTR de 3 % génère 300 vues. La même chaîne avec 9 % de CTR génère 900 vues. Pour le même contenu, la même fréquence, la même niche.
 {% endhint %}
 
----
+***
 
 ## Pourquoi la miniature prime sur le titre
 
 Dans l'écosystème YouTube actuel (mobile, sidebar, Shorts), la miniature est visible en premier — le titre est souvent tronqué ou invisible selon l'affichage. Sur mobile, qui représente 70 % du trafic YouTube, la miniature prend l'essentiel de l'espace visuel.
 
-La miniature doit donc fonctionner **seule**, sans le titre. Elle doit créer une question dans la tête du spectateur : *qu'est-ce que c'est ? je veux en savoir plus.* Pas nécessairement "cliquer" — d'abord, suspendre le scroll.
+La miniature doit donc fonctionner **seule**, sans le titre. Elle doit créer une question dans la tête du spectateur : _qu'est-ce que c'est ? je veux en savoir plus._ Pas nécessairement "cliquer" — d'abord, suspendre le scroll.
 
----
+***
 
 ## Ce que YouTube n'optimise pas à votre place
 
@@ -51,7 +59,7 @@ YouTube peut suggérer des titres, générer des chapitres, proposer des hashtag
 
 C'est aussi l'élément le plus facilement testable : vous pouvez remplacer une miniature sur une vidéo déjà publiée et voir l'impact sur le CTR en 48 heures. Aucune autre variable n'est aussi directement modifiable et mesurable.
 
----
+***
 
 ## Le piège de la belle image
 

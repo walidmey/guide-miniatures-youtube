@@ -1,10 +1,18 @@
 # Bibliothèque de prompts et templates réutilisables
 
+{% hint style="info" %}
+Construire une bibliothèque de prompts réutilisables permet de capitaliser sur ce qui fonctionne déjà sur votre audience. Au lieu de repartir de zéro, vous réutilisez des bases testées, puis vous les adaptez rapidement à chaque vidéo.
+{% endhint %}
+
 La première miniature générée avec Cowork vous donnera un résultat correct. La dixième sera meilleure — parce que vous aurez appris ce qui fonctionne sur votre audience et vous aurez constitué une bibliothèque de prompts éprouvés.
 
 Ce chapitre vous donne les templates de départ et la méthode pour construire votre propre bibliothèque.
 
----
+{% hint style="success" %}
+Avec une bibliothèque bien construite, vous pouvez passer d'un brief à une miniature exploitable en quelques minutes. Vous gagnez surtout du temps sur la phase de réflexion, car les structures efficaces sont déjà prêtes.
+{% endhint %}
+
+***
 
 ## 10 templates de prompts Nano Banana 2 pour YouTube
 
@@ -22,7 +30,7 @@ Bold text "[TEXTE CHOC]" in large white letters with black outline, right side.
 
 **Usage :** Très fort CTR dans les niches finance, vie personnelle, entrepreneuriat. Déclinable à l'infini.
 
----
+***
 
 ### Template 2 — Comparaison avant / après (transformation)
 
@@ -35,7 +43,7 @@ Red arrow or "VS" text in the center. Bold text "[RÉSULTAT]" at the top in whit
 
 **Usage :** Santé, fitness, finance, productivité. Le contraste avant/après génère une curiosité naturelle.
 
----
+***
 
 ### Template 3 — Expert avec chiffre clé (crédibilité)
 
@@ -48,7 +56,7 @@ Secondary text "[CONTEXTE]" below in white. Medium shot. 16:9, 4K.
 
 **Usage :** Finance, tech, productivité. Le chiffre spécifique crée de la curiosité.
 
----
+***
 
 ### Template 4 — Urgence et mise en garde (warning)
 
@@ -61,7 +69,7 @@ Bold text "ATTENTION" or "STOP" in red large font, upper portion. Secondary text
 
 **Usage :** Très haut CTR. À utiliser modérément — le clickbait pur nuit à la rétention.
 
----
+***
 
 ### Template 5 — Résultat concret (proof)
 
@@ -73,7 +81,7 @@ bottom-left in [color]. Professional product photography style. 16:9, 4K.
 
 **Usage :** Tech, productivité, création. Fonctionne sans visage — bon pour les chaînes anonymes.
 
----
+***
 
 ### Template 6 — Question rhétorique (curiosité)
 
@@ -85,7 +93,7 @@ or left-aligned. Clean typography, high contrast. No clutter. 16:9, 4K.
 
 **Usage :** Philosophie, éducation, développement personnel. Le minimalisme se démarque dans un flux chargé.
 
----
+***
 
 ### Template 7 — Réaction authentic (lifestyle)
 
@@ -98,7 +106,7 @@ Slightly vertical crop focus on person, horizontal 16:9 output. Authentic, not s
 
 **Usage :** Lifestyle, vlogs, voyages. L'authenticité perçue crée de la proximité.
 
----
+***
 
 ### Template 8 — Concept abstrait (tech / IA)
 
@@ -110,7 +118,7 @@ Bold text "[TITRE EN 2-3 MOTS]" in [color] with glow effect. High contrast. 16:9
 
 **Usage :** Tech, IA, innovation. Haut CTR sur les audiences 25-40 ans férus de technologie.
 
----
+***
 
 ### Template 9 — Side-by-side comparaison (tools/méthodes)
 
@@ -122,7 +130,7 @@ White or light background. Professional clean design. 16:9, 4K.
 
 **Usage :** Tech, marketing, finance. "X vs Y" est l'un des patterns de titre/miniature avec le plus haut CTR.
 
----
+***
 
 ### Template 10 — Liste numérotée (valeur immédiate)
 
@@ -135,18 +143,19 @@ illustration representing the topic below. Light clean background. Modern clean 
 
 **Usage :** Éducation, tutoriels, productivité. Le chiffre crée une attente précise.
 
----
+***
 
 ## Comment construire votre bibliothèque personnalisée
 
 {% stepper %}
 {% step %}
-### Identifier vos 3 meilleures miniatures historiques
+#### Identifier vos 3 meilleures miniatures historiques
 
 Regardez vos vidéos passées et notez les 3 qui ont le meilleur CTR. Qu'ont-elles en commun ? Émotion ? Couleur ? Format de texte ? Composition ?
 {% endstep %}
+
 {% step %}
-### Demander à Cowork d'analyser ces miniatures
+#### Demander à Cowork d'analyser ces miniatures
 
 Prenez une capture d'écran de ces miniatures et donnez-les à Cowork :
 
@@ -154,25 +163,28 @@ Prenez une capture d'écran de ces miniatures et donnez-les à Cowork :
 
 Cowork va extraire les caractéristiques communes et générer un template personnalisé.
 {% endstep %}
+
 {% step %}
-### Créer un fichier "Charte Miniatures" dans Cowork
+#### Créer un fichier "Charte Miniatures" dans Cowork
 
 Créez un fichier `charte-miniatures.md` dans votre dossier YouTube avec les éléments stables de votre style :
-- Palette de couleurs dominantes
-- Style typographique
-- Émotion principale qui fonctionne sur votre audience
-- Éléments à toujours inclure / à éviter
+
+* Palette de couleurs dominantes
+* Style typographique
+* Émotion principale qui fonctionne sur votre audience
+* Éléments à toujours inclure / à éviter
 
 Cowork utilisera ce fichier comme contexte de base pour chaque nouvelle miniature.
 {% endstep %}
+
 {% step %}
-### Documenter les résultats des tests
+#### Documenter les résultats des tests
 
 Après chaque A/B test concluant, notez ce qui a gagné et ajoutez une note au template correspondant. Au bout de 3 mois, votre bibliothèque de prompts reflétera exactement ce qui fonctionne sur votre audience spécifique.
 {% endstep %}
 {% endstepper %}
 
----
+***
 
 ## Le prompt ultime pour votre prochaine miniature
 

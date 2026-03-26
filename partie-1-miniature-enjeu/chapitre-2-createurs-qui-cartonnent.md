@@ -1,8 +1,16 @@
 # Ce que les créateurs qui cartonnent font différemment
 
+{% hint style="info" %}
+Les créateurs qui réussissent traitent leurs miniatures comme un système, pas comme une tâche de dernière minute. Ils répètent des choix visuels simples, lisibles et pensés pour gagner le clic.
+{% endhint %}
+
 Analyser les chaînes YouTube qui ont des CTR de 8 % et plus révèle des patterns visuels qui se répètent — indépendamment de la niche. Ce ne sont pas des accidents.
 
----
+{% hint style="warning" %}
+**Erreur fréquente :** improviser chaque miniature au dernier moment. Sans méthode claire sur le texte, le focal, l'émotion et le contraste, les visuels deviennent incohérents et le CTR plafonne.
+{% endhint %}
+
+***
 
 ## Les 5 patterns visuels des miniatures à fort CTR
 
@@ -18,7 +26,7 @@ Nano Banana 2 génère des expressions faciales crédibles et exagérées sur co
 
 Les miniatures performantes contiennent rarement plus de 3 à 5 mots. Ces mots sont en gros caractères, avec un contraste fort sur le fond, et répond à une question implicite du spectateur.
 
-Nano Banana 2 a une précision de rendu du texte de ~92 % — ce qui en fait l'un des rares modèles capables de générer du texte lisible directement dans l'image, sans post-traitement.
+Nano Banana 2 a une précision de rendu du texte de \~92 % — ce qui en fait l'un des rares modèles capables de générer du texte lisible directement dans l'image, sans post-traitement.
 
 ### 3. Un sujet clair, pas une composition chargée
 
@@ -36,7 +44,7 @@ Ce principe s'appelle la saillance contextuelle. Il est difficile à appliquer m
 
 La miniature et le titre sont un tandem. La miniature pose une question ou crée une attente. Le titre complète ou amplifie. Les deux ensemble doivent créer une curiosité irrésistible — sans être du clickbait (sans tenir la promesse implicite dans le contenu, YouTube pénalise via la rétention).
 
----
+***
 
 ## Les 3 erreurs qui plafonnent le CTR
 
@@ -46,11 +54,13 @@ Mettre 10 mots sur une miniature pour "tout expliquer" est une erreur fréquente
 
 Règle : 3 mots maximum dans la miniature. Le reste, c'est le titre.
 {% endtab %}
+
 {% tab title="Composition sans focal" %}
 Une scène belle mais sans point focal clair — plusieurs personnages de même taille, un décor détaillé, des éléments qui se disputent l'attention — ne convertit pas. L'œil ne sait pas où aller.
 
 Règle : un seul élément principal. Tout le reste en retrait.
 {% endtab %}
+
 {% tab title="Cohérence visuelle absente" %}
 Des miniatures qui changent de style à chaque vidéo (couleurs différentes, typographie différente, composition différente) n'aident pas le spectateur à reconnaître votre chaîne. La reconnaissance de marque est un levier de CTR sous-estimé : un abonné qui reconnaît votre miniature dans son feed clique plus facilement.
 
@@ -58,7 +68,7 @@ Règle : définir une charte visuelle simple (palette de 2-3 couleurs, style typ
 {% endtab %}
 {% endtabs %}
 
----
+***
 
 ## Ce que ça implique pour votre workflow
 

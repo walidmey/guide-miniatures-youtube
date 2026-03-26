@@ -1,10 +1,14 @@
-# Pourquoi votre miniature est plus importante que votre vidéo
+# Introduction
+
+{% hint style="info" %}
+Ce guide vous aide à créer des miniatures YouTube plus cliquables en moins de 5 minutes. Vous allez mettre en place un workflow simple avec Claude Cowork et Nano Banana 2.
+{% endhint %}
 
 C'est une idée qui dérange : votre miniature a plus d'impact sur la croissance de votre chaîne que votre contenu.
 
 Pas parce que le contenu ne compte pas. Parce que sans clic, personne ne voit votre contenu.
 
----
+***
 
 ## La mécanique du clic
 
@@ -14,7 +18,7 @@ Le taux de clic moyen sur YouTube est de 2 à 4 %. Les créateurs qui maîtrisen
 
 Ce n'est pas de la chance. C'est un système.
 
----
+***
 
 ## Le problème habituel
 
@@ -24,7 +28,7 @@ Ou alors ils confient ça à un freelance qui ne comprend pas leur ton. Ou ils p
 
 Aucun de ces chemins ne produit des miniatures cohérentes, testées, et optimisées pour le clic.
 
----
+***
 
 ## Ce que ce guide change
 
@@ -36,17 +40,21 @@ Claude Cowork orchestre le processus : il prend le titre de votre vidéo, génè
 
 Vous guidez. L'IA exécute.
 
----
+***
 
 ## Ce que vous allez construire
 
 À la fin de ce guide, vous aurez :
 
-- Un workflow complet dans Claude Cowork pour générer des miniatures en moins de 5 minutes
-- Une maîtrise du framework SLCT — la structure de prompt qui donne des images cohérentes et cliquables
-- Une bibliothèque de prompts réutilisables adaptés à votre thématique
-- Les bases du A/B testing pour savoir quelle miniature convertit le mieux
+* Un workflow complet dans Claude Cowork pour générer des miniatures en moins de 5 minutes
+* Une maîtrise du framework SLCT — la structure de prompt qui donne des images cohérentes et cliquables
+* Une bibliothèque de prompts réutilisables adaptés à votre thématique
+* Les bases du A/B testing pour savoir quelle miniature convertit le mieux
 
 {% hint style="info" %}
 **Avant de commencer :** Ce guide suppose que vous avez un compte Claude Pro ou Max avec accès à Cowork, et un accès à Google AI Studio (compte Google suffit). La configuration initiale prend 30 minutes. Ensuite, générer une miniature prend 5 minutes ou moins.
+{% endhint %}
+
+{% hint style="success" %}
+Vous avez tout ce qu'il faut pour commencer. Lancez votre premier workflow maintenant, puis améliorez chaque miniature à partir de résultats réels.
 {% endhint %}
